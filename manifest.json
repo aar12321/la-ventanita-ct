@@ -1,0 +1,37 @@
+{
+  "business": "La Ventanita CT",
+  "vertical": "restaurant",
+  "category": "Dominican street food",
+  "city": "Stamford CT",
+  "slug": "la-ventanita-ct",
+  "art_direction": "Ocean grill seafood; condensed coastal type",
+  "theme_key": "ocean-grill",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#0B1C2C",
+    "paper": "#F4F7FA",
+    "accent": "#0EA5E9",
+    "secondary": "#F97316"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(203) 918-9891",
+    "address": "470 West Main St, Stamford CT",
+    "email": "laventanitact@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
